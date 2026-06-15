@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+Client/node_modules/
+Server/node_modules/
+
+# Environment Variables
+.env
+Client/.env
+Server/.env
+
+# Build files
+dist/
+build/
+
+# Logs
+logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
